@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cn.mitangjiaoyou.cn/sitemap.xml
